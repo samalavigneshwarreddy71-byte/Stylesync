@@ -1,0 +1,353 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Elegant Fashion Color Palette */
+    --background: 30 30% 98%;
+    --foreground: 20 15% 15%;
+
+    --card: 30 25% 99%;
+    --card-foreground: 20 15% 15%;
+
+    --popover: 30 25% 99%;
+    --popover-foreground: 20 15% 15%;
+
+    /* Rose Gold Primary */
+    --primary: 15 45% 65%;
+    --primary-foreground: 30 30% 98%;
+
+    /* Soft Blush Secondary */
+    --secondary: 350 35% 95%;
+    --secondary-foreground: 20 15% 25%;
+
+    /* Warm Muted Tones */
+    --muted: 30 20% 94%;
+    --muted-foreground: 20 10% 50%;
+
+    /* Lavender Accent */
+    --accent: 280 30% 92%;
+    --accent-foreground: 280 30% 30%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 90%;
+    --input: 30 20% 88%;
+    --ring: 15 45% 65%;
+
+    --radius: 1rem;
+
+    /* Custom Fashion Colors */
+    --rose-gold: 15 45% 65%;
+    --rose-gold-light: 15 50% 85%;
+    --blush: 350 40% 92%;
+    --ivory: 40 40% 97%;
+    --champagne: 40 35% 88%;
+    --taupe: 30 15% 60%;
+    --charcoal: 20 10% 20%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(15 45% 65%) 0%, hsl(350 40% 75%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(30 30% 98%) 0%, hsl(350 35% 95%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(30 25% 99%) 0%, hsl(40 40% 97%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(40 35% 88%) 0%, hsl(350 35% 95%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(15 45% 65% / 0.15);
+    --shadow-card: 0 8px 30px -8px hsl(20 15% 15% / 0.08);
+    --shadow-elevated: 0 20px 50px -12px hsl(20 15% 15% / 0.12);
+
+    /* Sidebar (if needed) */
+    --sidebar-background: 30 30% 98%;
+    --sidebar-foreground: 20 15% 15%;
+    --sidebar-primary: 15 45% 65%;
+    --sidebar-primary-foreground: 30 30% 98%;
+    --sidebar-accent: 350 35% 95%;
+    --sidebar-accent-foreground: 20 15% 25%;
+    --sidebar-border: 30 20% 90%;
+    --sidebar-ring: 15 45% 65%;
+  }
+
+  .dark {
+    --background: 20 15% 10%;
+    --foreground: 30 20% 95%;
+
+    --card: 20 12% 14%;
+    --card-foreground: 30 20% 95%;
+
+    --popover: 20 12% 14%;
+    --popover-foreground: 30 20% 95%;
+
+    --primary: 15 50% 70%;
+    --primary-foreground: 20 15% 10%;
+
+    --secondary: 20 15% 18%;
+    --secondary-foreground: 30 20% 90%;
+
+    --muted: 20 12% 20%;
+    --muted-foreground: 30 15% 60%;
+
+    --accent: 280 25% 25%;
+    --accent-foreground: 280 30% 85%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 12% 22%;
+    --input: 20 12% 22%;
+    --ring: 15 50% 70%;
+
+    --rose-gold: 15 50% 70%;
+    --rose-gold-light: 15 40% 50%;
+    --blush: 350 30% 25%;
+    --ivory: 40 20% 15%;
+    --champagne: 40 20% 25%;
+    --taupe: 30 15% 50%;
+    --charcoal: 20 10% 85%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(15 50% 70%) 0%, hsl(350 35% 60%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(20 15% 10%) 0%, hsl(20 12% 14%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(20 12% 14%) 0%, hsl(20 15% 16%) 100%);
+
+    --sidebar-background: 20 15% 10%;
+    --sidebar-foreground: 30 20% 95%;
+    --sidebar-primary: 15 50% 70%;
+    --sidebar-primary-foreground: 20 15% 10%;
+    --sidebar-accent: 20 15% 18%;
+    --sidebar-accent-foreground: 30 20% 90%;
+    --sidebar-border: 20 12% 22%;
+    --sidebar-ring: 15 50% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-soft {
+    background: var(--gradient-soft);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Hide scrollbar but allow scrolling */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Glass effect */
+  .glass {
+    @apply bg-card/80 backdrop-blur-xl;
+  }
+
+  /* Safe area padding for mobile */
+  .safe-bottom {
+    padding-bottom: max(env(safe-area-inset-bottom), 1rem);
+  }
+}
+
+@layer components {
+  .feature-card {
+    @apply relative overflow-hidden rounded-2xl p-5 transition-all duration-300;
+    @apply bg-card shadow-card hover:shadow-elevated;
+    @apply hover:-translate-y-1;
+  }
+
+  .nav-item {
+    @apply flex flex-col items-center gap-1 p-2 transition-colors duration-200;
+    @apply text-muted-foreground hover:text-primary;
+  }
+
+  .nav-item.active {
+    @apply text-primary;
+  }
+
+  .clothing-card {
+    @apply relative aspect-[3/4] overflow-hidden rounded-xl;
+    @apply bg-muted shadow-soft transition-all duration-300;
+    @apply hover:shadow-card hover:scale-[1.02];
+  }
+
+  .outfit-preview {
+    @apply grid grid-cols-2 gap-2 p-3 rounded-2xl;
+    @apply bg-secondary/50;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3;
+    @apply rounded-full font-medium text-sm;
+    @apply gradient-primary text-primary-foreground;
+    @apply shadow-soft hover:shadow-card;
+    @apply transition-all duration-300 hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3;
+    @apply rounded-full font-medium text-sm;
+    @apply bg-secondary text-secondary-foreground;
+    @apply hover:bg-secondary/80;
+    @apply transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl;
+    @apply bg-muted/50 border border-border;
+    @apply text-foreground placeholder:text-muted-foreground;
+    @apply focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary;
+    @apply transition-all duration-200;
+  }
+
+  .page-container {
+    @apply min-h-screen pb-24 px-4 pt-4;
+    @apply bg-background;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-semibold text-foreground mb-4;
+  }
+
+  .card-icon {
+    @apply w-12 h-12 rounded-2xl flex items-center justify-center;
+    @apply gradient-warm;
+  }
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--secondary)) 50%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Stagger children animations */
+.stagger-children > * {
+  opacity: 0;
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.05s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.1s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.15s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.2s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.25s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.3s; }
+.stagger-children > *:nth-child(7) { animation-delay: 0.35s; }
+.stagger-children > *:nth-child(8) { animation-delay: 0.4s; }
